@@ -1,0 +1,6 @@
+{
+  "name": "CareerConnect",
+  "description": "Smart full-stack job portal with personalized career advice, custom seeker, employer, and admin dashboards, advanced filtering, and instant search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
